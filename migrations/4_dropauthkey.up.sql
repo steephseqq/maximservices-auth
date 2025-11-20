@@ -1,0 +1,2 @@
+ALTER TABLE users_auth
+DROP COLUMN IF EXISTS auth_key;

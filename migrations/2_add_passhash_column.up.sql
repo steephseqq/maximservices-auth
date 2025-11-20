@@ -1,0 +1,2 @@
+ALTER TABLE users_auth
+ADD COLUMN pass_hash BYTEA NOT NULL

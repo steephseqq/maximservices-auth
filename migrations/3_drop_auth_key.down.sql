@@ -1,0 +1,2 @@
+ALTER TABLE users_auth
+ADD COLUMN IF NOT EXISTS auth_key INTEGER
